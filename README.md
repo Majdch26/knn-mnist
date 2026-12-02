@@ -28,7 +28,7 @@ The report (3 pages, ICML 2026 template) is in `report.pdf`.
 ## Running it
 
 ```bash
-git clone https://github.com/<username>/knn-mnist.git
+git clone https://github.com/Majdch26/knn-mnist.git
 cd knn-mnist
 python3 -m venv venv
 source venv/bin/activate
